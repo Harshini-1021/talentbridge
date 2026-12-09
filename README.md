@@ -178,3 +178,11 @@ the HR workforce view, the agentic command bar, and the audit trail.
 Deliberately out of scope: resume/PDF upload, real course-provider integrations
 (the roadmap names real courses but does not call a catalogue API), email
 notifications, manager approval chains, and multi-tenancy.
+## Contributors
+- Harshini
+- Haritha
+-
+
+
+
+
